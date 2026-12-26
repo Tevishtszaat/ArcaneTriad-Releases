@@ -15,9 +15,9 @@ Get the latest player clients from the [v0.1.0 release](https://github.com/Tevis
 | Platform | Download | Archive |
 | --- | --- | --- |
 | Windows 10 / 11 (64-bit) | [ArcaneTriad_Win64.zip](https://github.com/Tevishtszaat/ArcaneTriad-Releases/releases/download/v0.1.0/ArcaneTriad_Win64.zip) | About 363 MB |
-| Linux (64-bit) | [ArcaneTriad_Linux64.zip](https://github.com/Tevishtszaat/ArcaneTriad-Releases/releases/download/v0.1.0/ArcaneTriad_Linux64.zip) | About 373 MB |
+| Linux (64-bit) | [ArcaneTriad_Linux64.zip on the v0.1.0 release](https://github.com/Tevishtszaat/ArcaneTriad-Releases/releases/tag/v0.1.0) | About 373 MB |
 
-If a direct download is not listed on the release yet, open the [v0.1.0 release page](https://github.com/Tevishtszaat/ArcaneTriad-Releases/releases/tag/v0.1.0) and grab the zip for your system from the assets list.
+The Linux client is listed on the [v0.1.0 release page](https://github.com/Tevishtszaat/ArcaneTriad-Releases/releases/tag/v0.1.0) as `ArcaneTriad_Linux64.zip`. If that file is not attached yet, check back on the release page.
 
 The Windows and Linux clients check this repository on startup and show an **Update available** notice in the lobby when a newer build is published. No Unity install is required.
 
